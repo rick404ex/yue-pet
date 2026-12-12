@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="余额桌宠">
+  <defs>
+    <linearGradient id="ypBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF6E7"/>
+      <stop offset="1" stop-color="#E8F7F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" fill="url(#ypBg)"/>
+  <circle cx="520" cy="40" r="110" fill="#FFE3C6" opacity="0.45"/>
+  <circle cx="76" cy="286" r="96" fill="#CDEFE3" opacity="0.4"/>
+  <g transform="translate(44 30) scale(0.94)">
+<svg x="0" y="0" width="240" height="212" viewBox="0 0 240 212" role="img" aria-label="余额桌宠小余额">
+  
+  <defs>
+    <linearGradient id="yzcFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFAF0"/>
+      <stop offset="1" stop-color="#FFE5C2"/>
+    </linearGradient>
+    <linearGradient id="yzcBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFEBD2"/>
+      <stop offset="1" stop-color="#FFD6A8"/>
+    </linearGradient>
+    <linearGradient id="yzcCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8AE6CB"/>
+      <stop offset="1" stop-color="#46BFA3"/>
+    </linearGradient>
+    <radialGradient id="yzcHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.42" stop-color="#9EE6C6" stop-opacity="0.40"/>
+      <stop offset="0.78" stop-color="#9EE6C6" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#9EE6C6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g class="bob">
+    <circle class="halo" cx="120" cy="116" r="92" fill="url(#yzcHalo)"/>
+    <ellipse cx="120" cy="198" rx="54" ry="9" fill="#3A2C20" opacity="0.10"/>
+
+    <g stroke="#3A2C20" stroke-width="5" stroke-linejoin="round" fill="url(#yzcFur)">
+      <path d="M74 70 L64 24 L104 52 Z"/>
+      <path d="M166 70 L176 24 L136 52 Z"/>
+    </g>
+    <g fill="#FFB3C2" opacity="0.92">
+      <path d="M80 62 L74 33 L98 51 Z"/>
+      <path d="M160 62 L166 33 L142 51 Z"/>
+    </g>
+
+    <rect x="76" y="132" width="88" height="64" rx="32" fill="url(#yzcBody)" stroke="#3A2C20" stroke-width="5"/>
+
+    <ellipse cx="120" cy="100" rx="60" ry="52" fill="url(#yzcFur)" stroke="#3A2C20" stroke-width="5"/>
+
+    <ellipse cx="76" cy="114" rx="10" ry="6" fill="#FFA8B8" opacity="0.6"/>
+    <ellipse cx="164" cy="114" rx="10" ry="6" fill="#FFA8B8" opacity="0.6"/>
+
+    <g stroke="#3A2C20" stroke-width="2" stroke-linecap="round" opacity="0.28">
+      <path d="M72 104 L54 100"/>
+      <path d="M72 111 L54 113"/>
+      <path d="M168 104 L186 100"/>
+      <path d="M168 111 L186 113"/>
+    </g>
+
+    
+      <g class="eyes">
+        <g class="eye">
+          <circle cx="102" cy="101" r="7" fill="#3A2C20"/>
+          <circle cx="104.6" cy="98.4" r="2.5" fill="#FFFFFF"/>
+          <circle cx="99.6" cy="104" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+        </g>
+        <g class="eye">
+          <circle cx="138" cy="101" r="7" fill="#3A2C20"/>
+          <circle cx="140.6" cy="98.4" r="2.5" fill="#FFFFFF"/>
+          <circle cx="135.6" cy="104" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+        </g>
+      </g>
+
+    <path d="M115 106 Q120 104 125 106 Q122 110 120 111 Q118 110 115 106 Z" fill="#E58A78"/>
+    <path d="M110 116 Q120 128 130 116 Q120 122 110 116 Z" fill="#3A2C20"/>
+
+    <g transform="rotate(-9 120 174)">
+      <rect x="94" y="156" width="52" height="36" rx="7" fill="url(#yzcCard)" stroke="#3A2C20" stroke-width="4"/>
+    </g>
+    <g transform="rotate(-9 120 174)" opacity="0.85">
+      <rect x="100" y="163" width="40" height="5" rx="2.5" fill="#FFFFFF" opacity="0.7"/>
+      <rect x="101" y="173" width="12" height="9" rx="2" fill="#FFD66E" stroke="#3A2C20" stroke-width="2"/>
+      <rect x="119" y="181" width="20" height="3.4" rx="1.7" fill="#FFFFFF" opacity="0.65"/>
+    </g>
+    <g stroke="#3A2C20" stroke-width="4" fill="#FFF6E8">
+      <ellipse cx="102" cy="188" rx="13" ry="9.5"/>
+      <ellipse cx="138" cy="188" rx="13" ry="9.5"/>
+    </g>
+
+    
+  </g>
+</svg></g>
+  <g>
+    <rect x="330" y="56" width="250" height="188" rx="20" fill="#FFFDF8" stroke="#EFE1CC" stroke-width="2"/>
+    <g transform="rotate(-8 358 92)">
+      <rect x="336" y="76" width="46" height="32" rx="6" fill="#5FCBB0" stroke="#3A2C20" stroke-width="3"/>
+      <rect x="343" y="83" width="24" height="4" rx="2" fill="#FFFFFF" opacity="0.7"/>
+    </g>
+    <circle cx="474" cy="92" r="11" fill="#FFD66E" stroke="#3A2C20" stroke-width="2"/>
+    <circle cx="500" cy="92" r="11" fill="#FFD66E" stroke="#3A2C20" stroke-width="2"/>
+    <circle cx="526" cy="92" r="11" fill="#FFD66E" stroke="#3A2C20" stroke-width="2"/>
+    <rect x="356" y="134" width="198" height="9" rx="4.5" fill="#F1E2CD"/>
+    <rect x="356" y="134" width="116" height="9" rx="4.5" fill="#FF9A5C"/>
+    <rect x="356" y="160" width="120" height="30" rx="9" fill="#FFE9D8" stroke="#FFD2B0"/>
+    <circle cx="376" cy="175" r="6" fill="#F2703A"/>
+    <rect x="390" y="170" width="52" height="4" rx="2" fill="#B98A66" opacity="0.7"/>
+    <rect x="390" y="178" width="34" height="4" rx="2" fill="#B98A66" opacity="0.45"/>
+    <rect x="356" y="204" width="150" height="26" rx="13" fill="#FFF3E2"/>
+    <rect x="362" y="210" width="26" height="14" rx="7" fill="#FFC46B"/>
+    <rect x="396" y="214" width="96" height="6" rx="3" fill="#C9B49C" opacity="0.55"/>
+  </g>
+</svg>

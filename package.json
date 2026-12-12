@@ -1,0 +1,34 @@
+{
+  "name": "@local/yue-pet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "余额桌宠：DSHM 里的常驻小猫，盯余额、盯每笔花费、盯早晚高峰。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "DETAIL.md",
+    "preview.svg",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

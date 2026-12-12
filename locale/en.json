@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Balance pet",
+    "description": "A pet floating above the DSHM window that tracks one wallet: the remaining balance, each fare with the balance left, and morning/evening commute peak countdowns. Click the pet to open the card, log a fare in one tap, undo, or recalibrate; drag the pet to move it. The balance is manual — the pet cannot read a transit card.",
+    "detail": "DETAIL.md"
+  }
+}
